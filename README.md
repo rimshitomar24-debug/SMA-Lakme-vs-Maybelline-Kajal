@@ -1,5 +1,5 @@
 # Lakmé Eyeconic vs Maybelline Colossal Kajal: Text Analytics of Flipkart Reviews
-*Social Media Analytics (SMA), final individual project*
+*Social Media Analytics (SMA)*
 
 ## Objective
 This project scrapes Flipkart customer reviews of two rival kajal brands, **Lakmé Eyeconic Kajal** and **Maybelline Colossal Kajal**, with **requests + BeautifulSoup**, then applies the full text-analytics pipeline from the course. The goal is to find out what buyers praise and complain about, which problems pull ratings down, and where each product is weaker than its rival.
