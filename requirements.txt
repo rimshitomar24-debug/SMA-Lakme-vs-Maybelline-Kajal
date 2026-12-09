@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+spacy
+textblob
+gensim
+scikit-learn
+scipy
+wordcloud
